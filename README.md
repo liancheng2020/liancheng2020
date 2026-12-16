@@ -13,8 +13,8 @@ Android 弹出确认框时暂停跳转，避免用户还没点「打开」就被
 
 **DeepSeek Harness 插件**
 
-- **[余额哨兵](https://github.com/liancheng2020/dsh-balance-sentinel)**：余额两级预警，风险解除后发恢复通知。
 - **[AIHOT 雷达](https://github.com/liancheng2020/dsh-aihot-radar)**：让 Agent 查资讯，提醒额度重置。
+- **[余额哨兵](https://github.com/liancheng2020/dsh-balance-sentinel)**：余额两级预警，风险解除后发恢复通知。
 
 ## 技术笔记
 
